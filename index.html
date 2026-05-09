@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios Virtuales Profesionales</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d;
+      color: #f0f0f0;
+      scroll-behavior: smooth;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+      background: linear-gradient(90deg, #00ffcc, #0077ff);
+      padding: 25px;
+      text-align: center;
+      color: #000;
+    }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { margin: 5px 0 0 0; font-size: 1.2em; }
+
+    nav {
+      position: fixed;
+      top:0; width: 100%;
+      background:#111;
+      padding:10px 0;
+      text-align:center;
+      z-index:100;
+    }
+    nav a {
+      margin:0 15px;
+      color:#00ffcc;
+      text-decoration:none;
+      font-weight:bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color:#00cc99; }
+
+    .container { max-width: 1200px; margin: 100px auto 20px; padding: 20px; }
+
+    .grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .card {
+      background: #1f1f1f;
+      border-radius: 10px;
+      padding: 20px;
+      flex: 1 1 250px;
+      max-width: 320px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0, 255, 204, 0.4);
+      transition: transform 0.3s, box-shadow 0.3s, opacity 0.6s, transform 0.6s;
+      opacity: 0; transform: translateY(20px);
+    }
+    .card.visible { opacity:1; transform: translateY(0); }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(0, 255, 204, 0.6);
+    }
+
+    .card h2 { color: #00ffcc; margin-bottom: 10px; }
+    .card p { color: #d0d0d0; font-size: 0.95em; line-height: 1.4em; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #00cc99; }
+
+    .section-title {
+      text-align: center;
+      font-size: 2em;
+      color: #00ffcc;
+      margin: 40px 0 20px 0;
+    }
+
+    #toggleTheme {
+      position: fixed;
+      bottom: 20px; right: 20px;
+      padding: 10px 15px;
+      background: #00ffcc;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 100;
+    }
+
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 25px 15px;
+      color: #888;
+      margin-top: 40px;
+    }
+    footer a { color:#00ffcc; text-decoration:none; font-weight:bold; }
+    footer a:hover { color:#00cc99; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#numeros">Números Virtuales</a>
+  <a href="#servicios">Servicios</a>
+</nav>
+
+<header>
+  <h1>🌍 Servicios Virtuales Profesionales</h1>
+  <p>Activación rápida de números virtuales y soluciones digitales confiables 🚀</p>
+</header>
+
+<div class="container">
+
+  <!-- Números Virtuales -->
+  <h2 id="numeros" class="section-title">Números Virtuales Disponibles</h2>
+  <div class="grid">
+    <div class="card">
+      <h2>$3.20 - Básicos</h2>
+      <p>🇰🇭 Camboya 🇮🇩 Indonesia 🇧🇩 Bangladesh 🇲🇩 Moldavia 🇵🇭 Filipinas 🇦🇷 Argentina Premium 🇦🇫 Afganistán 🇲🇳 Mongolia 🇪🇪 Estonia 🇨🇦 Canadá Premium 🇧🇷 Brasil Premium 🇭🇰 Hong Kong 🇳🇱 Países Bajos 🇲🇦 Marruecos</p>
+      <p>Activación rápida para apps y plataformas digitales.</p>
+      <a class="btn" href="https://wa.me/5358752291?text=Hola,%20quiero%20comprar%20un%20número%20virtual%20de%20$3.20">Comprar Ahora</a>
+    </div>
+
+    <div class="card">
+      <h2>$6 - USA / Portugal / Reino Unido</h2>
+      <p>🇺🇸 USA Premium 🇵🇹 Portugal Premium 🇬🇧 Reino Unido Premium</p>
+      <p>Ideal para cuentas internacionales y plataformas premium.</p>
+      <a class="btn" href="https://wa.me/5358752291?text=Hola,%20quiero%20comprar%20un%20número%20virtual%20de%20$6">Comprar Ahora</a>
+    </div>
+
+    <div class="card">
+      <h2>$12 - Europa</h2>
+      <p>🇩🇪 Alemania Premium 🇪🇸 España Premium 🇮🇹 Italia Premium 🇫🇷 Francia Premium</p>
+      <p>Para negocios y verificaciones en Europa, con máxima confiabilidad.</p>
+      <a class="btn" href="https://wa.me/5358752291?text=Hola,%20quiero%20comprar%20un%20número%20virtual%20de%20$12">Comprar Ahora</a>
+    </div>
+  </div>
+
+  <!-- Servicios Profesionales -->
+  <h2 id="servicios" class="section-title">Servicios Profesionales</h2>
+  <div class="grid">
+    <div class="card">
+      <h2>Páginas de Ventas y Catálogos</h2>
+      <p>Diseño profesional de páginas de ventas, catálogos digitales y proyectos automáticos. Ideal para emprendedores y negocios.</p>
+      <a class="btn" href="https://wa.me/5358752291?text=Hola,%20quiero%20un%20sitio%20de%20ventas%20o%20catálogo">Solicitar Servicio</a>
+    </div>
+
+    <div class="card">
+      <h2>Automatización y Bots</h2>
+      <p>Configuración de páginas automáticas, bots de atención, sistemas de reservas y mensajes automáticos.</p>
+      <a class="btn" href="https://wa.me/5358752291?text=Hola,%20quiero%20automatizar%20mi%20negocio">Solicitar Servicio</a>
+    </div>
+
+    <div class="card">
+      <h2>Marketing Digital</h2>
+      <p>Gestión de redes sociales, embudos de ventas, publicidad y optimización de perfiles para negocios.</p>
+      <a class="btn" href="https://wa.me/5358752291?text=Hola,%20quiero%20servicios%20de%20marketing%20digital">Solicitar Servicio</a>
+    </div>
+  </div>
+</div> <!-- Cierre container -->
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Servicios Virtuales Profesionales | Contacto vía <a href="https://wa.me/5358752291">WhatsApp</a></p>
+</footer>
+
+<!-- Botón Light/Dark Mode -->
+<button id="toggleTheme">🌙</button>
+
+<script>
+  // Animación scroll para tarjetas
+  const cards = document.querySelectorAll('.card');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  cards.forEach(card => observer.observe(card));
+
+  // Toggle Light/Dark Mode
+  const toggle = document.getElementById('toggleTheme');
+  toggle.addEventListener('click', () => {
+    document.body.classList.toggle('light');
+    if(document.body.classList.contains('light')) {
+      document.body.style.background = '#f0f0f0';
+      document.body.style.color = '#0d0d0d';
+      toggle.textContent = '🌙';
+    } else {
+      document.body.style.background = '#0d0d0d';
+      document.body.style.color = '#f0f0f0';
+      toggle.textContent = '☀️';
+    }
+  });
+</script>
+
+</body>
+</html>
